@@ -23,4 +23,4 @@ tags:
 
 - `man loginctl`
 - `man systemd-logind`
-- [systemctl](systemctl/README.md)
+- [systemctl](../systemctl/README.md)
