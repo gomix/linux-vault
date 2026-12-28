@@ -54,7 +54,6 @@ hyprctl version
 hyprctl -j version | jq -r '.version'
 hyprctl -j monitors
 hyprctl -j clients
-hyprctl --batch "monitors; workspaces"
 ```
 
 
